@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Dat Pham (@datphalm): AI Agent Security, Systems &amp; Multimodal Tooling. Cinematic Gargantua black hole accretion disk drawn from 1,356 contributions across 314 active days." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Dat Pham (@datphalm): AI Agent Security, Systems &amp; Multimodal Tooling. Cinematic Gargantua black hole accretion disk drawn from 1,356 contributions across 313 active days." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -20,7 +20,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Antigravity III: 3 years on GitHub, 1,356 contributions in the last 12 months, 314 active days (86.0%), longest streak 112 days, peak day 516 commits." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Antigravity III: 3 years on GitHub, 1,356 contributions in the last 12 months, 313 active days (85.8%), longest streak 112 days, peak day 516 commits." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
